@@ -1,0 +1,9 @@
+{
+  "packages": {
+    "calculator": {
+      "version": "1.0.0",
+      "description": "Command-line calculator",
+      "path": "packages/calculator/calculator.jar"
+    }
+  }
+}
